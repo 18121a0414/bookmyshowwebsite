@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Tickets</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="booking">
+  <div class="page-wrapper">
+
+    <!-- SIMPLE NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <a href="index.html">
+          <img src="/BMS Images/bookmyshow-logo-vector.png" alt="BookMyShow" class="logo">
+        </a>
+      </div>
+      <div class="navbar-right">
+        <button class="location-btn">
+          <span id="booking-city-text">Hyderabad</span> ▾
+        </button>
+        <a href="signin.html" class="btn">Sign In</a>
+        <a href="signup.html" class="btn">Sign Up</a>
+      </div>
+    </nav>
+
+    <div class="booking-wrapper">
+      <!-- Poster + Details -->
+      <div class="booking-hero">
+        <img id="movie-poster" src="" alt="Movie Poster">
+        <div class="booking-details">
+          <h1 id="movie-title">Movie Title</h1>
+          <p class="booking-meta" id="movie-meta1"></p>
+          <p class="booking-meta" id="movie-meta2"></p>
+
+          <div class="booking-tags" id="movie-tags">
+            <!-- tags from JS -->
+          </div>
+
+          <div class="booking-extra">
+            <p id="movie-desc"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- White card with options -->
+      <div class="booking-card">
+        <!-- Cinema -->
+        <div class="form-row">
+          <label>Select Cinema</label>
+          <div class="chip-row">
+            <input type="radio" id="cinema1" name="cinema" value="PVR Nexus Mall">
+            <label class="chip" for="cinema1">PVR Nexus Mall</label>
+
+            <input type="radio" id="cinema2" name="cinema" value="INOX GVK One">
+            <label class="chip" for="cinema2">INOX GVK One</label>
+
+            <input type="radio" id="cinema3" name="cinema" value="AMB Cinemas">
+            <label class="chip" for="cinema3">AMB Cinemas</label>
+          </div>
+        </div>
+
+        <!-- Date -->
+        <div class="form-row">
+          <label>Select Date</label>
+          <div class="chip-row">
+            <input type="radio" id="date1" name="date" value="Today">
+            <label class="chip" for="date1">Today</label>
+
+            <input type="radio" id="date2" name="date" value="Tomorrow">
+            <label class="chip" for="date2">Tomorrow</label>
+
+            <input type="radio" id="date3" name="date" value="Day After">
+            <label class="chip" for="date3">Day After</label>
+          </div>
+        </div>
+
+        <!-- Time -->
+        <div class="form-row">
+          <label>Select Time</label>
+          <div class="chip-row">
+            <input type="radio" id="time1" name="time" value="10:30 AM">
+            <label class="chip" for="time1">10:30 AM</label>
+
+            <input type="radio" id="time2" name="time" value="2:00 PM">
+            <label class="chip" for="time2">2:00 PM</label>
+
+            <input type="radio" id="time3" name="time" value="7:30 PM">
+            <label class="chip" for="time3">7:30 PM</label>
+          </div>
+        </div>
+
+        <div class="booking-bottom">
+          <p class="booking-note">
+            Please select cinema, date and time to proceed to seat selection.
+          </p>
+          <button class="proceed-btn" id="proceed-seats-btn">Proceed to Seats</button>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Booking Successful</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .success-wrapper {
+      max-width: 500px;
+      margin: 80px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+      text-align: center;
+      font-family: "Inter", sans-serif;
+    }
+
+    .success-icon {
+      font-size: 70px;
+      color: #28a745;
+      margin-bottom: 20px;
+    }
+
+    .success-title {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .success-text {
+      font-size: 18px;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .success-details {
+      text-align: left;
+      background: #f7f7f7;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .go-home-btn {
+      padding: 12px 26px;
+      border: none;
+      outline: none;
+      border-radius: 30px;
+      background: #ff4d6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+
+    .go-home-btn:hover {
+      background: #ff1946;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="success-wrapper">
+    <div class="success-icon">✔</div>
+
+    <div class="success-title">Booking Successful!</div>
+
+    <div class="success-text">
+      Your tickets have been booked successfully 🎉  
+      Below are your booking details:
+    </div>
+
+    <div class="success-details">
+      <p><strong>Movie:</strong> <span id="s-movie"></span></p>
+      <p><strong>Cinema:</strong> <span id="s-cinema"></span></p>
+      <p><strong>Date:</strong> <span id="s-date"></span></p>
+      <p><strong>Time:</strong> <span id="s-time"></span></p>
+      <p><strong>Seats:</strong> <span id="s-seats"></span></p>
+      <p><strong>Total Paid:</strong> <span id="s-amount"></span></p>
+    </div>
+
+    <button class="go-home-btn" onclick="window.location.href='index.html'">
+      Go to Home
+    </button>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    document.getElementById("s-movie").textContent  = params.get("movieTitle");
+    document.getElementById("s-cinema").textContent = params.get("cinema");
+    document.getElementById("s-date").textContent   = params.get("date");
+    document.getElementById("s-time").textContent   = params.get("time");
+    document.getElementById("s-seats").textContent  = params.get("seats");
+    document.getElementById("s-amount").textContent = "₹" + params.get("amount");
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="/BMS Images/bookmyshow-logo-vector.png">
+  <title>BookMyShow</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="home">
+  <div class="page-wrapper">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="navbar-left">
+        <a href="index.html">
+          <img src="/BMS Images/bookmyshow-logo-vector.png" alt="BookMyShow" class="logo">
+        </a>
+        <input
+          type="text"
+          class="search"
+          placeholder="Search for Movies, Events, Plays..."
+        />
+      </div>
+      <div class="navbar-right">
+
+  <!-- LOCATION DROPDOWN -->
+  <div class="location-dropdown">
+  <button class="location-btn">
+    <span id="current-city">Hyderabad</span> ▾
+  </button>
+
+  <div class="city-menu" id="cityMenu">
+    <p data-city="Hyderabad">Hyderabad</p>
+    <p data-city="Chennai">Chennai</p>
+    <p data-city="Bengaluru">Bengaluru</p>
+    <p data-city="Delhi">Delhi</p>
+    <p data-city="Mumbai">Mumbai</p>
+    <p data-city="Pune">Pune</p>
+    <p data-city="Kolkata">Kolkata</p>
+    <p data-city="Vizag">Vizag</p>
+  </div>
+</div>
+
+
+
+  <a href="signin.html" class="btn">Sign In</a>
+  <a href="signup.html" class="btn">Sign Up</a>
+</div>
+
+    </nav>
+
+    <!-- MOVIES SECTION -->
+    <section class="movie-section">
+
+      <div class="section-header">
+        <h2>Recommended Movies</h2>
+        <a href="movies.html" class="see-all">See All ›</a>
+      </div>
+
+      <div class="movie-slider">
+
+        <!-- LEFT ARROW -->
+        <button
+        class="slider-arrow left"
+    onclick="document.getElementById('movieRow').scrollLeft -= 320;">
+        ‹
+        </button>
+
+        <!-- MOVIE ROW (SLIDER) -->
+        <div class="movie-row" id="movieRow">
+
+          <!-- 1. THE GIRLFRIEND -->
+          <div class="movie-card">
+            <img src="/BMS Images/The-Girlfriend.jpeg" alt="The Girlfriend">
+            <h3>The Girlfriend</h3>
+            <p class="movie-meta">Telugu • Romance, Drama</p>
+            <a href="booking.html?movie=girlfriend
+&title=The Girlfriend
+&poster=/BMS Images/The-Girlfriend.jpeg
+&lang=Telugu • 2D
+&genre=Romance, Drama
+&desc=A young couple navigates love, emotions, and unexpected twists."
+
+                class="book-btn">Book Tickets</a>
+          </div>
+
+          <!-- 2. KAANTHA -->
+          <div class="movie-card">
+            <img src="/BMS Images/Kaantha.jpg" alt="Kaantha">
+            <h3>Kaantha</h3>
+            <p class="movie-meta">Telugu • Thriller</p>
+            <a href="booking.html?movie=kaantha
+&title=Kaantha
+&poster=/BMS Images/Kaantha.jpg
+&lang=Telugu • 2D
+&genre=Thriller
+&desc=A gripping thriller filled with mystery and suspense."
+class="book-btn">Book Tickets</a>
+
+          </div>
+
+          <!-- 3. DE DE PYAAR DE 2 -->
+          <div class="movie-card">
+            <img src="/BMS Images/de-de-pyaar-de-2.jpg" alt="De De Pyaar De 2">
+            <h3>De De Pyaar De 2</h3>
+            <p class="movie-meta">Hindi • Comedy, Romance</p>
+            <a 
+  href="booking.html?movie=dede2
+&title=De De Pyaar De 2
+&poster=/BMS Images/de-de-pyaar-de-2.jpg
+&lang=Hindi • 2D
+&genre=Comedy, Romance
+&desc=A fun-filled romantic comedy with unexpected twists."
+
+  class="book-btn">
+  Book Tickets
+</a>
+
+          </div>
+
+          <!-- 4. JATADHARA -->
+          <div class="movie-card">
+            <img src="/BMS Images/Jatadhara.webp" alt="Jatadhara">
+            <h3>Jatadhara</h3>
+            <p class="movie-meta">Telugu • Action</p>
+            <a 
+  href="booking.html?movie=jatadhara
+&title=Jatadhara
+&poster=/BMS Images/Jatadhara.webp
+&lang=Telugu • 2D
+&genre=Action
+&desc=An intense action drama about courage and destiny."
+
+  class="book-btn">
+  Book Tickets
+</a>
+
+          </div>
+
+          <!-- 5. BAHUBALI -->
+          <div class="movie-card">
+            <img src="/BMS Images/Bahubali-the epic.webp" alt="Bahubali: The Epic">
+            <h3>Bahubali: The Epic</h3>
+            <p class="movie-meta">Telugu • Epic, Action</p>
+            <a 
+  href="booking.html?movie=bahubali
+&title=Bahubali: The Epic
+&poster=/BMS Images/Bahubali-the epic.webp
+&lang=Telugu • 2D
+&genre=Epic, Action
+&desc=The legendary epic returns with grand visuals and powerful storytelling."
+
+  class="book-btn">
+  Book Tickets
+</a>
+
+          </div>
+
+          <!-- 6. SHIVA (Appears only after scroll) -->
+          <div class="movie-card">
+            <img src="/BMS Images/Shhiva.jpeg" alt="Shiva">
+            <h3>Shiva</h3>
+            <p class="movie-meta">Telugu • Action, Drama</p>
+            <a 
+  href="booking.html?movie=shiva
+&title=Shiva
+&poster=/BMS Images/Shhiva.jpeg
+&lang=Telugu • 2D
+&genre=Action, Drama
+&desc=A high-octane action drama packed with emotion and intensity."
+
+  class="book-btn">
+  Book Tickets
+</a>
+
+          </div>
+
+        </div>
+
+        
+        <!-- RIGHT ARROW -->
+<button
+  class="slider-arrow right"
+  onclick="document.getElementById('movieRow').scrollLeft += 320;"
+>
+  ›
+</button>
+      </div>
+
+    </section>
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+      <img src="/BMS Images/Screenshot 2025-11-12 at 1.02.01 AM.png" alt="Hero" class="hero-img">
+    </section>
+
+
+    <section class="live-events-section">
+  <h2 class="section-title">The Best Of Live Events</h2>
+
+  <div class="live-events-row">
+
+    <!-- Comedy Shows -->
+    <a href="#" class="live-card">
+      <div class="live-card-img-wrapper">
+        <img src="/BMS Images/Comedy Shows.png" alt="Comedy Shows">
+      </div>
+      <h3>Comedy Shows</h3>
+      <p>100+ Events</p>
+    </a>
+
+    <!-- Amusement Park -->
+    <a href="#" class="live-card">
+      <div class="live-card-img-wrapper">
+        <img src="/BMS Images/Amusement Park.png" alt="Amusement Park">
+      </div>
+      <h3>Amusement Park</h3>
+      <p>15+ Events</p>
+    </a>
+
+    <!-- Art & Crafts -->
+    <a href="#" class="live-card">
+      <div class="live-card-img-wrapper">
+        <img src="/BMS Images/Art & Crafts.png" alt="Art & Crafts">
+      </div>
+      <h3>Art & Crafts</h3>
+      <p>275+ Events</p>
+    </a>
+
+    <!-- Kids -->
+    <a href="#" class="live-card">
+      <div class="live-card-img-wrapper">
+        <img src="/BMS Images/Kids.png" alt="Kids Events">
+      </div>
+      <h3>Kids</h3>
+      <p>15+ Events</p>
+    </a>
+
+    <!-- Theatre Shows -->
+    <a href="#" class="live-card">
+      <div class="live-card-img-wrapper">
+        <img src="/BMS Images/Theatre Shows.png" alt="Theatre Shows">
+      </div>
+      <h3>Theatre Shows</h3>
+      <p>10+ Events</p>
+    </a>
+
+  </div>
+</section>
+
+
+
+<section class="music-studio-section">
+  <div class="music-header">
+    <h2>Your Music Studio</h2>
+    <a href="#" class="see-all"></a>
+  </div>
+
+  <div class="music-row">
+    <!-- CARD 1 -->
+    <a href="/music-bismil.html" class="music-card">
+      <div class="music-img-wrapper">
+        <span class="music-badge">PROMOTED</span>
+        <img src="/BMS Images/bismil ki mehfil.jpeg" alt="Bismil Ki Mehfil">
+      </div>
+      <div class="music-info">
+        <p class="music-date">Sat, 22 Nov</p>
+        <h3 class="music-title">Bismil Ki Mehfil Live At Quake Arena</h3>
+        <p class="music-venue">Quake Arena: Hyderabad</p>
+        <p class="music-tagline">Club Gigs</p>
+      </div>
+    </a>
+
+    <!-- CARD 2 -->
+    <a href="music-satrangi.html" class="music-card">
+      <div class="music-img-wrapper">
+        <img src="/BMS Images/Satrangi Re.jpg" alt="Satrangi Re">
+      </div>
+      <div class="music-info">
+        <p class="music-date">Sat, 29 Nov</p>
+        <h3 class="music-title">Satrangi Re by Sonu Nigam - Hyderabad</h3>
+        <p class="music-venue">The League: Hyderabad</p>
+        <p class="music-tagline">Concerts</p>
+      </div>
+    </a>
+
+    <!-- CARD 3 -->
+    <a href="music-nucleya.html" class="music-card">
+      <div class="music-img-wrapper">
+        <img src="/BMS Images/Nucleya Rabz.jpeg" alt="Nucleya">
+      </div>
+      <div class="music-info">
+        <p class="music-date">Sat, 29 Nov</p>
+        <h3 class="music-title">NUCLEYA at PRISM CLUB</h3>
+        <p class="music-venue">Prism Club and Kitchen: Hyderabad</p>
+        <p class="music-tagline">Club Gigs</p>
+      </div>
+    </a>
+
+    <!-- CARD 4 -->
+    <a href="music-sanam.html" class="music-card">
+      <div class="music-img-wrapper">
+        <img src="/BMS Images/Sanam India Tour.jpeg" alt="Sanam India Tour">
+      </div>
+      <div class="music-info">
+        <p class="music-date">Sat, 17 Jan</p>
+        <h3 class="music-title">Sanam India Tour - Hyderabad</h3>
+        <p class="music-venue">Hitex Exhibition Center: Hyderabad</p>
+        <p class="music-tagline">Concerts</p>
+      </div>
+    </a>
+
+</div>
+</section>
+
+<!--Premiere-->
+    <section class="premiere-section">
+      <div class="premiere-header">
+        <h2>Premieres</h2>
+        <p>Brand new releases every Friday</p>
+      </div>
+
+      <div class="premiere-row">
+        <div class="premiere-card">
+          <img src="/BMS Images/East of wall.jpg" alt="East of Wall">
+          <span class="premiere-tag">PREMIERE</span>
+          <h3>East of Wall</h3>
+          <p>English</p>
+        </div>
+        <div class="premiere-card">
+          <img src="/BMS Images/gunslingers.jpg" alt="Guns Lingers">
+          <span class="premiere-tag">PREMIERE</span>
+          <h3>Guns Lingers</h3>
+          <p>English</p>
+        </div>
+        <div class="premiere-card">
+          <img src="/BMS Images/Indra.jpg" alt="Indra">
+          <span class="premiere-tag">PREMIERE</span>
+          <h3>Indra</h3>
+          <p>Tamil</p>
+        </div>
+        <div class="premiere-card">
+          <img src="/BMS Images/Little Box of Sweets.jpg" alt="Little Box of Sweets">
+          <span class="premiere-tag">PREMIERE</span>
+          <h3>Little Box of Sweets</h3>
+          <p>English</p>
+        </div>
+        <div class="premiere-card">
+          <img src="/BMS Images/small things like these.jpg" alt="Small things like these">
+          <span class="premiere-tag">PREMIERE</span>
+          <h3>Small things like these</h3>
+          <p>English</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+<footer class="bms-footer">
+
+  <div class="footer-top">
+    <div class="line"></div>
+    <img src="/BMS Images/bookmyshow-logo-vector.png" alt="BookMyShow" class="footer-logo">
+    <div class="line"></div>
+  </div>
+
+  <div class="footer-social">
+    <a href="https://www.facebook.com/BookMyShowIN"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://x.com/BookMyShow/"><i class="fab fa-x-twitter"></i></a>
+    <a href="https://www.instagram.com/bookmyshowin/"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.youtube.com/user/BookMyShow/featured"><i class="fab fa-youtube"></i></a>
+    <a href="https://in.pinterest.com/bookmyshow/"><i class="fab fa-pinterest-p"></i></a>
+    <a href="https://www.linkedin.com/company/bookmyshow/"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <p class="footer-copy">
+    Copyright 2025 © Bigtree Entertainment Pvt. Ltd. All Rights Reserved.
+  </p>
+
+  <p class="footer-text">
+    The content and images used on this site are copyright protected...
+  </p>
+
+</footer>
+
+
+<!-- FontAwesome Icons -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js" crossorigin="anonymous"></script>
+
+
+  </div>
+</body>
+</html>

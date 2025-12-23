@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Select Seats</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="seats">
+  <div class="page-wrapper">
+
+    <nav class="navbar">
+      <div class="navbar-left">
+        <a href="index.html">
+          <img src="/BMS Images/bookmyshow-logo-vector.png" alt="BookMyShow" class="logo">
+        </a>
+      </div>
+      <div class="navbar-right">
+        <button class="location-btn">
+          <span id="seats-city-text">Hyderabad</span> ▾
+        </button>
+      </div>
+    </nav>
+
+    <div class="seats-wrapper">
+      <!-- Header -->
+      <div class="seats-header">
+        <div>
+          <h1 id="seats-movie-title">Movie Name</h1>
+          <p id="seats-show-info">Cinema • Date • Time</p>
+        </div>
+        <div class="seats-price-summary">
+          <span id="seats-total-price">₹0</span>
+          <span class="seats-small" id="seats-count-text">0 tickets selected</span>
+        </div>
+      </div>
+
+      <!-- Main Card -->
+      <div class="seats-card">
+        <!-- Legend -->
+        <div class="seats-legend">
+          <div class="legend-item">
+            <div class="legend-box available"></div><span>Available</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-box selected"></div><span>Selected</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-box booked"></div><span>Booked</span>
+          </div>
+        </div>
+
+        <!-- Screen -->
+        <div class="screen-bar">
+          <div class="screen-line"></div>
+          <p>SCREEN THIS WAY</p>
+        </div>
+
+        <!-- Seats Area -->
+        <div class="seats-area">
+          <!-- Row A -->
+          <div class="seat-row">
+            <div class="row-label">A</div>
+            <div class="seat-row-grid">
+              <!-- A1–A10 -->
+              <div class="seat"><input type="checkbox" id="A1" class="seat-checkbox" value="A1"><label for="A1">A1</label></div>
+              <div class="seat"><input type="checkbox" id="A2" class="seat-checkbox" value="A2"><label for="A2">A2</label></div>
+              <div class="seat"><input type="checkbox" id="A3" class="seat-checkbox" value="A3"><label for="A3">A3</label></div>
+              <div class="seat"><input type="checkbox" id="A4" class="seat-checkbox" value="A4"><label for="A4">A4</label></div>
+              <div class="seat"><input type="checkbox" id="A5" class="seat-checkbox" value="A5"><label for="A5">A5</label></div>
+              <div class="seat"><input type="checkbox" id="A6" class="seat-checkbox" value="A6"><label for="A6">A6</label></div>
+              <div class="seat"><input type="checkbox" id="A7" class="seat-checkbox" value="A7"><label for="A7">A7</label></div>
+              <div class="seat"><input type="checkbox" id="A8" class="seat-checkbox" value="A8"><label for="A8">A8</label></div>
+              <div class="seat"><input type="checkbox" id="A9" class="seat-checkbox" value="A9"><label for="A9">A9</label></div>
+              <div class="seat"><input type="checkbox" id="A10" class="seat-checkbox" value="A10"><label for="A10">A10</label></div>
+            </div>
+          </div>
+
+          <!-- Row B -->
+          <div class="seat-row">
+            <div class="row-label">B</div>
+            <div class="seat-row-grid">
+              <div class="seat"><input type="checkbox" id="B1" class="seat-checkbox" value="B1"><label for="B1">B1</label></div>
+              <div class="seat"><input type="checkbox" id="B2" class="seat-checkbox" value="B2"><label for="B2">B2</label></div>
+              <div class="seat"><input type="checkbox" id="B3" class="seat-checkbox" value="B3"><label for="B3">B3</label></div>
+              <div class="seat"><input type="checkbox" id="B4" class="seat-checkbox" value="B4"><label for="B4">B4</label></div>
+              <div class="seat"><input type="checkbox" id="B5" class="seat-checkbox" value="B5"><label for="B5">B5</label></div>
+              <div class="seat"><input type="checkbox" id="B6" class="seat-checkbox" value="B6"><label for="B6">B6</label></div>
+              <div class="seat"><input type="checkbox" id="B7" class="seat-checkbox" value="B7"><label for="B7">B7</label></div>
+              <div class="seat"><input type="checkbox" id="B8" class="seat-checkbox" value="B8"><label for="B8">B8</label></div>
+              <div class="seat"><input type="checkbox" id="B9" class="seat-checkbox" value="B9"><label for="B9">B9</label></div>
+              <div class="seat"><input type="checkbox" id="B10" class="seat-checkbox" value="B10"><label for="B10">B10</label></div>
+            </div>
+          </div>
+
+          <!-- You can copy these blocks to create C, D, etc -->
+        </div>
+
+        <!-- Footer -->
+        <div class="seats-footer-row">
+          <div class="seats-footer-text">
+            <p id="seats-small-text">No seats selected.</p>
+            <p class="seats-small">Price per ticket: ₹200</p>
+          </div>
+          <button class="btn" id="confirm-seats-btn">Confirm Booking</button>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
